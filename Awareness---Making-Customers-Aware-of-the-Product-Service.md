@@ -1,4 +1,5 @@
 Category	Activity	Description applied to Provider Enrollment
+
 1000	Awareness	
 In Business Interaction Modeling (BIM) the first step in the end-to-end process is to enable the potential customer/client to become aware of the opportunity to become a registered participant or to receive a service.  Awareness campaigns can include pushing information to potential applicants (for example, using a list of providers who have recently been licensed) or adding keywords that will index the informational part of the website so that web surfers will become aware of the opportunity to become a Medicare provider.
 	
