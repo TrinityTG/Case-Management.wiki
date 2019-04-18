@@ -1,11 +1,14 @@
 Category	Activity	Description applied to Provider Enrollment
-1000	Awareness	In Business Interaction Modeling (BIM) the first step in the end-to-end process is to enable the potential customer/client to become aware of the opportunity to become a registered participant or to receive a service.  Awareness campaigns can include pushing information to potential applicants (for example, using a list of providers who have recently been licensed) or adding keywords that will index the informational part of the website so that web surfers will become aware of the opportunity to become a Medicare provider.
-	Engage Public Relations	Make the public relations organization aware of the program based on a change that may be important to a stakeholder group.  
+1000	Awareness	
+In Business Interaction Modeling (BIM) the first step in the end-to-end process is to enable the potential customer/client to become aware of the opportunity to become a registered participant or to receive a service.  Awareness campaigns can include pushing information to potential applicants (for example, using a list of providers who have recently been licensed) or adding keywords that will index the informational part of the website so that web surfers will become aware of the opportunity to become a Medicare provider.
+	
+1100   Engage Public Relations	Make the public relations organization aware of the program based on a change that may be important to a stakeholder group.  
 		Contact stakeholder groups with program existance and value.
 		Annual Report preparation (may go in 2000 category)
 		
 		
 1900	Reporting	Each phase of the end-to-end Provider Enrollment process has its own reporting capabilities.  Specialized analytics are described in the 9000-series.  Fraud, waste and abuse is addressed in the 8500 series as part of ongoing providfer performance monitoring.  Reporting on ongoing and specialized campaigns to inform the pool of potential candidates (and later renewal candidates) 
+
 2000	Application requirements	The second step in the classic business interaction model is to explain the eligibility requirements and the types of certification that are possible.
 2100	Application Portal	The organization may have a web site with a uniform look and feel for all its programs.  Such a site can be very rigid and does not readily target the user who is interested in submitting applications or someone from the public who wants to see what information can be accessed on the site through interactive queries.  Internal web sites may provide published reports but not dynamic ones.  The organization web site can provide a link to the application portal.
 	Portal Updates	The application portal should have a place to post different kinds of updates.  One type is news about the business domain.  A second type is news about the application:  planned new features, minor changes, revisions to online help, information on the help desk, tips on how to remember your password; features that users may have forgotten about. IN the middle is a description of the fee structure.  Someday organizations will charge higher fees for mailed applications than for ones submitted online. 
